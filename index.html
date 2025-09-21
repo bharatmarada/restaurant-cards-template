@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .restaurant-cards{
+            margin: 20px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap:20px
+        }
+        .restaurant-card1{
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 10px 10px 40px grey;
+        }
+        .restaurant-img img{
+            width:100%;
+            height:200px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+        .restaurant-img{
+            position: relative;
+        }
+        .restaurant-img .discount{
+            position: absolute;
+            bottom: 10px;
+            left:5px;
+            background-color: red;
+            color: white;
+            padding:5px;
+            border-radius: 5px;
+            font-weight: 750;
+        }
+
+        .group-leftRight-elements{
+            display: flex;
+            justify-content: space-between;
+        }
+        .restaurant-details{
+            padding: 10px;
+        }
+        .rating
+        {
+            background-color: green;
+            color: white;
+            padding: 5px;
+            border-radius: 5px;
+            font-weight: 700;
+            text-align: center;
+
+        }
+        .Restaurant-name{
+            font-weight: 700;
+        }
+        .group2-leftRight-elements{
+            display: flex;
+            justify-content: space-between;
+            margin: 5px;
+            color: gray;
+        }
+        .group3-leftRight-elements{
+           display: flex;
+            justify-content: space-between;
+            margin: 5px;
+            color: gray; 
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="restaurant-cards">
+        <div class = "restaurant-card1">
+            <div class="restaurant-img">
+                <img src="https://i.ytimg.com/vi/a6R6kUSG7cs/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGBEgXChyMA8=&rs=AOn4CLD-EciVNlJXMEoCHD4pOVq95y0lxQ">
+                <div class="discount"> 40% Off UpT0 &#x20b9 400</div>
+            </div>
+            <div class="restaurant-details">
+                <div class="group-leftRight-elements">
+                    <p class="Restaurant-name">Domino's Pizza</p>
+                    <p class="rating">4.6 &#x2605</p> 
+                </div>
+                <div class="group2-leftRight-elements">
+                    <p class="Menu"> Pizza,Fast Food,Deserts</p>
+                    <p class="price"> &#x20b9 400 for Two</p>
+                    </div>
+                 <div class="group3-leftRight-elements">
+                    <p class="Address">Patlipada Road, Thane West, Mumbai</p>
+                    <p class="kilometer"> 2.3KM</p>
+                    </div>
+            </div>
+        </div>
+       <!-- KFC Restaurant Card 2 START -->
+        <div class = "restaurant-card1">
+            <div class="restaurant-img">
+                <img src="https://kfc.com.mm/wp-content/uploads/2023/06/SHARED-MEALS.jpg">
+                <div class="discount"> Wednesday Deal 15-piece bucket for ₹ 399 </div>
+            </div>
+            <div class="restaurant-details">
+                <div class="group-leftRight-elements">
+                    <p class="Restaurant-name">KFC</p>
+                    <p class="rating">5.0 &#x2605</p> 
+                </div>
+                <div class="group2-leftRight-elements">
+                    <p class="Menu"> Chicken wings,Combo,Bucket</p>
+                    <p class="price"> &#x20b9 500 for 2</p>
+                    </div>
+                 <div class="group3-leftRight-elements">
+                    <p class="Address">Patlipada Road, Thane West, Mumbai</p>
+                    <p class="kilometer"> 2.3KM</p>
+                    </div>
+            </div>
+        </div>
+        <!-- KFC Restaurant Card 2 END -->
+
+         <!-- Pizza HUT Restaurant Card 3 START -->
+        <div class = "restaurant-card1">
+            <div class="restaurant-img">
+                <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/80f040545552605e33eba09f8fa30be9">
+                <div class="discount"> 50% Off UpT0 &#x20b9 600
+                    <p>Grab Your Deal</p>
+                </div>
+            </div>
+            <div class="restaurant-details">
+                <div class="group-leftRight-elements">
+                    <p class="Restaurant-name">Pizza Hut</p>
+                    <p class="rating">4.0 &#x2605</p> 
+                </div>
+                <div class="group2-leftRight-elements">
+                    <p class="Menu"> Pizza,Toasted,Pizza Mania</p>
+                    <p class="price"> &#x20b9 400 for Two</p>
+                    </div>
+                 <div class="group3-leftRight-elements">
+                    <p class="Address">Patlipada Road, Thane West, Mumbai</p>
+                    <p class="kilometer"> 2.3KM</p>
+                    </div>
+            </div>
+        </div>
+         <!-- Pizza HUT Restaurant Card 3 END -->
+        
+          <!-- MC Donald's Restaurant Card 4 START -->
+         <div class = "restaurant-card1">
+            <div class="restaurant-img">
+                <img src="https://external-preview.redd.it/the-most-beloved-mcdonalds-menu-item-of-all-time-thats-not-v0-ZIoJE7r-Yw-rKyRHn4tcBhH-yytp58-Y8EhE5azdk98.jpg?width=1080&crop=smart&auto=webp&s=67ef869a272b6bdc2aba171e95431b7149e443f8">
+                <div class="discount"> Get Combo at Just &#x20b9 249</div>
+            </div>
+            <div class="restaurant-details">
+                <div class="group-leftRight-elements">
+                    <p class="Restaurant-name">MC Donald's</p>
+                    <p class="rating">4.6 &#x2605</p> 
+                </div>
+                <div class="group2-leftRight-elements">
+                    <p class="Menu">Burger,IceCream,Drinks</p>
+                    <p class="price"> &#x20b9 400 for Two</p>
+                    </div>
+                 <div class="group3-leftRight-elements">
+                    <p class="Address">Patlipada Road, Thane West, Mumbai</p>
+                    <p class="kilometer"> 2.3KM</p>
+                    </div>
+            </div>
+        </div>
+         <!--  MC Donald's Restaurant Card 4 END -->
+
+
+         <!-- Burger KING Restaurant Card 5 START -->
+         <div class = "restaurant-card1">
+            <div class="restaurant-img">
+                <img src="https://tb-static.uber.com/prod/image-proc/processed_images/4f2f41c5ddddbd0f7a53084449acce2b/30be7d11a3ed6f6183354d1933fbb6c7.jpeg">
+                <div class="discount"> 60% Off UpT0 &#x20b9 800</div>
+            </div>
+            <div class="restaurant-details">
+                <div class="group-leftRight-elements">
+                    <p class="Restaurant-name">Burger KING</p>
+                    <p class="rating">3.9 &#x2605</p> 
+                </div>
+                <div class="group2-leftRight-elements">
+                    <p class="Menu">Burger,Nuggets,French fries</p>
+                    <p class="price"> &#x20b9 400 for Two</p>
+                    </div>
+                 <div class="group3-leftRight-elements">
+                    <p class="Address">Patlipada Road, Thane West, Mumbai</p>
+                    <p class="kilometer"> 2.3KM</p>
+                    </div>
+            </div>
+        </div>
+         <!-- Burger KING Restaurant Card 5 END -->
+
+    </div>
+</body>
+</html>
